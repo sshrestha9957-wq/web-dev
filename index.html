@@ -1,12 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <style> 
+    <style>
+        :root {
+            --color-darkblue: #086288;
+            --color-blue: #4d8dba;
+            --color-skyblue: #97d7ff;
+            --color-beige: #ffefc4;
+        }
+
+        body{
+            font-family: monospace;
+            background-color: var(--color-skyblue);
+        }
+    
         h1, h2, h3, h4, h5, h6 {
             font-family:serif; 
             font-size: 25px;
             font-style: oblique;
         }
+
+        #para1, #para2, #para4 {
+            color:rgb(28, 35, 159);
+        }
+        #para3, #para5 {
+            color:blueviolet;
+        }
+        .text-bold {
+            font-weight: bold; 
+        }
+        .italic {
+            font-style: italic;
+        }
+
+        .card {
+            border: 1px solid red;
+            border-radius: 4px;
+            width: 200px;
+            text-align: center; 
+            margin-bottom: 20px;
+        }
+        .card .card-profession {
+            font-weight: bold; 
+        }
+        .card-actor .card-name {
+            color: green;
+        }
+        .card-actress .card-name{
+            color: pink; 
+        }
+        
     </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -31,5 +74,26 @@
     <img src="./images/lollipop.jpeg" alt="tea and lollipop yumm." height="400" width="300" style="object-fit:cover">
     <img src="./images/monku.jpeg" alt="monkey" height=""200" width="400">
     <img src="./images/catan.jpeg" alt="playing catan" height="400" width="400" style="object-fit:contain">
+
+    <p id="para1" class="text-bold italic"> this styling is for the first paragraph. </p>
+    <p id="para2" class="text-bold italic"> this styling is for the second paragraph. </p>
+    <p id="para3"> this styling is for the third paragraph. </p>
+    <p id="para4" class="text-bold italic"> this styling is for the fourth paragraph. </p>
+    <p id="para5"> this styling is for the fifth paragraph. </p>
+
+    <div class="card card-actor">
+        <div class="content">
+            <p class="card-name"> Tom Felton </p>
+            <p class="card-profession"> Actor</p>
+        </div>
+    </div>
+
+    <div class="card card-actress">
+        <div class="content">
+            <p class="card-name"> Emma Watson </p>
+            <p class="card-profession"> Actress </p>
+        </div>
+    </div>
+
 </body>
 </html>
