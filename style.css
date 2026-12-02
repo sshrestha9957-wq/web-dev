@@ -1,0 +1,39 @@
+:root {
+            --color-darkblue: #086288;
+            --color-blue: #4d8dba;
+            --color-skyblue: #97d7ff;
+            --color-beige: #ffefc4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: monospace;
+        }
+    
+        h1, h2, h3, h4, h5, h6 {
+            font-family:serif; 
+            font-size: 25px;
+            font-style: oblique;
+        }
+
+        ol {
+            list-style-type:lower-latin;
+        }
+        ol li::first-letter {
+            text-transform: uppercase;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: var(--color-darkblue);
+        }
+
+        ul li::first-letter {
+            text-transform:uppercase;
+            font-size:x-large;
+            font-weight: 300;
+            color: aquamarine;
+        }
